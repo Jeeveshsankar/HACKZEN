@@ -1,0 +1,61 @@
+name: hackzen
+description: "Where Ideas Become Startups - A complete Hackathon management app."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.5.1
+  hooks_riverpod: ^2.5.1
+  flutter_hooks: ^0.20.5
+  go_router: ^13.2.0
+  firebase_core: ^2.27.0
+  firebase_auth: ^4.17.3
+  cloud_firestore: ^4.15.5
+  firebase_storage: ^11.7.0
+  firebase_messaging: ^14.7.14
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.0
+  lottie: ^3.1.2
+  shimmer: ^3.0.0
+  glassmorphism: ^3.0.0
+  fl_chart: ^0.68.0
+  cached_network_image: ^3.3.1
+  image_picker: ^1.0.7
+  dio: ^5.4.1
+  hive_flutter: ^1.1.0
+  agora_rtc_engine: ^6.3.2
+  razorpay_flutter: ^1.3.5
+  share_plus: ^8.0.2
+  flutter_local_notifications: ^17.1.0
+  permission_handler: ^11.3.0
+  geolocator: ^11.0.0
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^5.1.0
+  video_player: ^2.8.6
+  record: ^5.1.0
+  speech_to_text: ^6.6.2
+  confetti: ^0.7.0
+  animated_text_kit: ^4.2.2
+  sensors_plus: ^6.1.1
+  flutter_staggered_animations: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  very_good_analysis: ^5.1.0
+  flutter_lints: ^5.0.0
+
+dependency_overrides:
+  record_platform_interface: 1.4.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
